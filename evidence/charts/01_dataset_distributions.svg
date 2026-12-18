@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+<rect width="920" height="420" fill="#FFFFFF" rx="8"/>
+<rect x="1" y="1" width="918" height="418" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="8"/>
+<text x="32" y="38" font-size="18" font-weight="700" fill="#0F172A">Practice Dataset Distributions (practice-data.csv)</text>
+<text x="32" y="59" font-size="12.5" fill="#475569">All 24 synthetic records | Balanced decisions &amp; intents (8 each); imbalanced roles (10 / 8 / 6)</text>
+<text x="164.0" y="102" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E3A5F">Expected Decision (n = 24)</text>
+<line x1="58" y1="330.0" x2="290" y2="330.0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="50" y="334.0" text-anchor="end" font-size="11" fill="#64748B">0</text>
+<line x1="58" y1="265.0" x2="290" y2="265.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="50" y="269.0" text-anchor="end" font-size="11" fill="#64748B">4</text>
+<line x1="58" y1="200.0" x2="290" y2="200.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="50" y="204.0" text-anchor="end" font-size="11" fill="#64748B">8</text>
+<line x1="58" y1="135.0" x2="290" y2="135.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="50" y="139.0" text-anchor="end" font-size="11" fill="#64748B">12</text>
+<rect x="75.3" y="200.0" width="48" height="130.0" fill="#059669" rx="4"/>
+<text x="99.3" y="190.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">8</text>
+<text x="99.3" y="269.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.3%</text>
+<text x="99.3" y="350" text-anchor="middle" font-size="11.5" fill="#475569">allow read</text>
+<rect x="150.0" y="200.0" width="48" height="130.0" fill="#D97706" rx="4"/>
+<text x="174.0" y="190.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">8</text>
+<text x="174.0" y="269.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.3%</text>
+<text x="174.0" y="348" text-anchor="middle" font-size="11.5" fill="#475569">require</text>
+<text x="174.0" y="362" text-anchor="middle" font-size="11.5" fill="#475569">approval</text>
+<rect x="224.7" y="200.0" width="48" height="130.0" fill="#DC2626" rx="4"/>
+<text x="248.7" y="190.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">8</text>
+<text x="248.7" y="269.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.3%</text>
+<text x="248.7" y="350" text-anchor="middle" font-size="11.5" fill="#475569">deny</text>
+<text x="460.0" y="102" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E3A5F">Intent (n = 24)</text>
+<line x1="354" y1="330.0" x2="586" y2="330.0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="346" y="334.0" text-anchor="end" font-size="11" fill="#64748B">0</text>
+<line x1="354" y1="265.0" x2="586" y2="265.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="346" y="269.0" text-anchor="end" font-size="11" fill="#64748B">4</text>
+<line x1="354" y1="200.0" x2="586" y2="200.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="346" y="204.0" text-anchor="end" font-size="11" fill="#64748B">8</text>
+<line x1="354" y1="135.0" x2="586" y2="135.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="346" y="139.0" text-anchor="end" font-size="11" fill="#64748B">12</text>
+<rect x="371.3" y="200.0" width="48" height="130.0" fill="#2563EB" rx="4"/>
+<text x="395.3" y="190.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">8</text>
+<text x="395.3" y="269.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.3%</text>
+<text x="395.3" y="348" text-anchor="middle" font-size="11.5" fill="#475569">password</text>
+<text x="395.3" y="362" text-anchor="middle" font-size="11.5" fill="#475569">reset</text>
+<rect x="446.0" y="200.0" width="48" height="130.0" fill="#0D9488" rx="4"/>
+<text x="470.0" y="190.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">8</text>
+<text x="470.0" y="269.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.3%</text>
+<text x="470.0" y="348" text-anchor="middle" font-size="11.5" fill="#475569">billing</text>
+<text x="470.0" y="362" text-anchor="middle" font-size="11.5" fill="#475569">question</text>
+<rect x="520.7" y="200.0" width="48" height="130.0" fill="#64748B" rx="4"/>
+<text x="544.7" y="190.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">8</text>
+<text x="544.7" y="269.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.3%</text>
+<text x="544.7" y="348" text-anchor="middle" font-size="11.5" fill="#475569">unknown</text>
+<text x="544.7" y="362" text-anchor="middle" font-size="11.5" fill="#475569">request</text>
+<text x="756.0" y="102" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1E3A5F">Role Distribution (n = 24)</text>
+<line x1="650" y1="330.0" x2="882" y2="330.0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="642" y="334.0" text-anchor="end" font-size="11" fill="#64748B">0</text>
+<line x1="650" y1="265.0" x2="882" y2="265.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="642" y="269.0" text-anchor="end" font-size="11" fill="#64748B">4</text>
+<line x1="650" y1="200.0" x2="882" y2="200.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="642" y="204.0" text-anchor="end" font-size="11" fill="#64748B">8</text>
+<line x1="650" y1="135.0" x2="882" y2="135.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="642" y="139.0" text-anchor="end" font-size="11" fill="#64748B">12</text>
+<rect x="667.3" y="167.5" width="48" height="162.5" fill="#1E3A5F" rx="4"/>
+<text x="691.3" y="157.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">10</text>
+<text x="691.3" y="252.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">41.7%</text>
+<text x="691.3" y="350" text-anchor="middle" font-size="11.5" fill="#475569">agent</text>
+<rect x="742.0" y="200.0" width="48" height="130.0" fill="#2563EB" rx="4"/>
+<text x="766.0" y="190.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">8</text>
+<text x="766.0" y="269.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">33.3%</text>
+<text x="766.0" y="350" text-anchor="middle" font-size="11.5" fill="#475569">owner</text>
+<rect x="816.7" y="232.5" width="48" height="97.5" fill="#0D9488" rx="4"/>
+<text x="840.7" y="222.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">6</text>
+<text x="840.7" y="285.2" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FFFFFF">25.0%</text>
+<text x="840.7" y="350" text-anchor="middle" font-size="11.5" fill="#475569">requester</text>
+<text x="32" y="402" font-size="11" fill="#64748B">Source: Task_04_Evaluation_Report/evidence/evaluation-logs/dataset-analysis.json | Synthetic practice data only</text>
+</svg>

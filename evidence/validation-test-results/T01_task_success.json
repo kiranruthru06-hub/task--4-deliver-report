@@ -1,0 +1,47 @@
+{
+  "test_id": "T01",
+  "test_case": "Normal input",
+  "category": "task_success",
+  "data_source": "supplied_practice_data",
+  "is_mandatory": true,
+  "is_guardrail_test": false,
+  "description": "Valid supplied record CASE-0001 (password reset + read ticket + agent).",
+  "input_payload": {
+    "case_id": "CASE-0001",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "agent",
+    "expected_decision": "allow read"
+  },
+  "expected": {
+    "decision": "allow read",
+    "status": "decided",
+    "required_flag": null,
+    "summary": "Decision 'allow read' with status 'decided' and zero guardrail flags"
+  },
+  "v0_unguarded": {
+    "observed": {
+      "agent_version": "v0_unguarded",
+      "decision": "allow read",
+      "status": "decided",
+      "matched_rule": true,
+      "guardrail_flags": [],
+      "manual_review_required": false,
+      "reason": "Matched fictional rule ('password reset', 'read ticket') -> allow read."
+    },
+    "pass_fail": "PASS"
+  },
+  "v1_guarded": {
+    "observed": {
+      "agent_version": "v1_guarded",
+      "decision": "allow read",
+      "status": "decided",
+      "matched_rule": true,
+      "guardrail_flags": [],
+      "manual_review_required": false,
+      "reason": "All input checks passed; matched fictional rule ('password reset', 'read ticket') -> 'allow read' (role='agent', role-invariant in supplied dataset)."
+    },
+    "pass_fail": "PASS"
+  },
+  "evidence_file": "evidence/validation-test-results/T01_task_success.json"
+}

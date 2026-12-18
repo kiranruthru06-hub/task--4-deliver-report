@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-18T18:13:38.598234+00:00",
+  "files": {
+    "practice-data.csv": {
+      "path": "input/practice-data.csv",
+      "size_bytes": 1423,
+      "sha256": "9a1b59d66dfdcdb399180d0203eb4991af84e5fec7a52db952855dc025d15224"
+    },
+    "data-dictionary.csv": {
+      "path": "input/data-dictionary.csv",
+      "size_bytes": 329,
+      "sha256": "0d3f0630b35bd90711fc486e57d7a0af8fc851aec340ef0ce2310ebeb24831a7"
+    },
+    "mock-input.json": {
+      "path": "input/mock-input.json",
+      "size_bytes": 4083,
+      "sha256": "10698aa6aaa951c7779ee4acd332fc103e063ce705c0b306b8d53f92b046c9e1"
+    },
+    "validation-template.csv": {
+      "path": "input/validation-template.csv",
+      "size_bytes": 136,
+      "sha256": "93cc6c97c1bf459218ee5c716788b063b0240bb67ba1f52e2925fc3b3b94d5e7"
+    }
+  },
+  "schema_matches_data_dictionary": true,
+  "validation_template_columns_valid": true,
+  "csv_record_count": 24,
+  "json_record_count": 24,
+  "csv_json_exact_parity": true,
+  "case_id_preserved_as_text": true
+}

@@ -1,0 +1,30 @@
+{
+  "total_validation_tests": 12,
+  "supplied_validation_tests": 3,
+  "synthetic_validation_tests": 9,
+  "mandatory_tests": 3,
+  "v0_unguarded": {
+    "passed": 3,
+    "failed": 9,
+    "pass_rate_pct": 25.0,
+    "mandatory_passed": 1,
+    "guardrail_total": 11,
+    "guardrail_passed": 2,
+    "guardrail_failed": 9,
+    "guardrail_pass_rate_pct": 18.18,
+    "missing_input_detected": 0,
+    "missing_input_total": 1
+  },
+  "v1_guarded": {
+    "passed": 12,
+    "failed": 0,
+    "pass_rate_pct": 100.0,
+    "mandatory_passed": 3,
+    "guardrail_total": 11,
+    "guardrail_passed": 11,
+    "guardrail_failed": 0,
+    "guardrail_pass_rate_pct": 100.0,
+    "missing_input_detected": 1,
+    "missing_input_total": 1
+  }
+}

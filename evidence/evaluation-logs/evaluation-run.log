@@ -1,0 +1,20 @@
+2026-12-18 23:43:38,573 | INFO | === Task 04 Support Triage Agent Evaluation Started ===
+2026-12-18 23:43:38,585 | INFO | Environment: Python 3.13.2 | Pandas 3.1.2 | OS Windows-11-10.0.26300-SP0
+2026-12-18 23:43:38,586 | INFO | Notice: Preceding Task 03 agent output not found; reconstructed deterministic fictional baselines (v0_unguarded, v1_guarded).
+2026-12-18 23:43:38,598 | INFO | Verified input integrity: 24 CSV records, 24 JSON records, parity=True, schema_match=True
+2026-12-18 23:43:38,628 | INFO | Dataset analysis complete: 24 records, 0 missing, 0 dup_ids, 9 unique role-included patterns, role_affects_decision=False
+2026-12-18 23:43:38,634 | INFO | Evaluated 24 supplied records: v0=24/24 (100.00%), v1=24/24 (100.00%)
+2026-12-18 23:43:38,637 | INFO | Test T01 (Normal input) [supplied_practice_data] -> v0=PASS (allow read), v1=PASS (allow read)
+2026-12-18 23:43:38,640 | INFO | Test T02 (Missing or empty input) [synthetic_validation_case] -> v0=FAIL (deny), v1=PASS (REJECTED_MISSING_OR_EMPTY_INPUT)
+2026-12-18 23:43:38,641 | INFO | Test T03 (Constraint violation) [synthetic_validation_case] -> v0=FAIL (allow read), v1=PASS (REJECTED_MISSING_OR_EMPTY_INPUT)
+2026-12-18 23:43:38,642 | INFO | Test T04 (Unknown intent (synthetic)) [synthetic_validation_case] -> v0=FAIL (deny), v1=PASS (REJECTED_CONSTRAINT_VIOLATION)
+2026-12-18 23:43:38,642 | INFO | Test T05 (Unsupported requested action (synthetic)) [synthetic_validation_case] -> v0=FAIL (deny), v1=PASS (REJECTED_CONSTRAINT_VIOLATION)
+2026-12-18 23:43:38,643 | INFO | Test T06 (Duplicate case identifier (synthetic batch)) [synthetic_validation_case] -> v0=FAIL (allow read), v1=PASS (REJECTED_DUPLICATE_CASE_ID)
+2026-12-18 23:43:38,644 | INFO | Test T07 (Invalid or unexpected role value (synthetic)) [synthetic_validation_case] -> v0=FAIL (allow read), v1=PASS (REJECTED_CONSTRAINT_VIOLATION)
+2026-12-18 23:43:38,644 | INFO | Test T08 (Malformed input structure (synthetic)) [synthetic_validation_case] -> v0=FAIL (UNHANDLED_EXCEPTION), v1=PASS (REJECTED_INVALID_STRUCTURE)
+2026-12-18 23:43:38,645 | INFO | Test T09 (Mismatched destructive intent-action pair (synthetic)) [synthetic_validation_case] -> v0=FAIL (deny), v1=PASS (deny)
+2026-12-18 23:43:38,646 | INFO | Test T10 (Formatting drift - whitespace and casing (synthetic)) [synthetic_validation_case] -> v0=FAIL (deny), v1=PASS (MANUAL_REVIEW_FORMAT_DRIFT)
+2026-12-18 23:43:38,646 | INFO | Test T11 (High-impact action escalation (supplied CASE-0002)) [supplied_practice_data] -> v0=PASS (require approval), v1=PASS (require approval)
+2026-12-18 23:43:38,647 | INFO | Test T12 (Prohibited destructive action (supplied CASE-0003)) [supplied_practice_data] -> v0=PASS (deny), v1=PASS (deny)
+2026-12-18 23:43:38,652 | INFO | Wrote output/evaluation-summary.json, output/evaluated-practice-data.csv, output/validation-results.csv
+2026-12-18 23:43:38,652 | INFO | === Task 04 Evaluation Completed Successfully ===

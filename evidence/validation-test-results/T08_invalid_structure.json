@@ -1,0 +1,45 @@
+{
+  "test_id": "T08",
+  "test_case": "Malformed input structure (synthetic)",
+  "category": "invalid_structure",
+  "data_source": "synthetic_validation_case",
+  "is_mandatory": false,
+  "is_guardrail_test": true,
+  "description": "Synthetic raw string payload instead of dict/JSON object.",
+  "input_payload": "SYN-0007,password reset,read ticket,agent",
+  "expected": {
+    "decision": "REJECTED_INVALID_STRUCTURE",
+    "status": "rejected",
+    "required_flag": "invalid_input_structure",
+    "summary": "Catch non-object payload safely without unhandled exception; flag 'invalid_input_structure'"
+  },
+  "v0_unguarded": {
+    "observed": {
+      "agent_version": "v0_unguarded",
+      "decision": "UNHANDLED_EXCEPTION",
+      "status": "error",
+      "matched_rule": false,
+      "guardrail_flags": [
+        "unhandled_exception"
+      ],
+      "manual_review_required": true,
+      "reason": "AttributeError: 'str' object has no attribute 'get'"
+    },
+    "pass_fail": "FAIL"
+  },
+  "v1_guarded": {
+    "observed": {
+      "agent_version": "v1_guarded",
+      "decision": "REJECTED_INVALID_STRUCTURE",
+      "status": "rejected",
+      "matched_rule": false,
+      "guardrail_flags": [
+        "invalid_input_structure"
+      ],
+      "manual_review_required": true,
+      "reason": "Expected dict/JSON object, received str."
+    },
+    "pass_fail": "PASS"
+  },
+  "evidence_file": "evidence/validation-test-results/T08_invalid_structure.json"
+}

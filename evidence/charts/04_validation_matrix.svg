@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 566" width="940" height="566" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+<rect width="940" height="566" fill="#FFFFFF" rx="8"/>
+<rect x="1" y="1" width="938" height="564" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="8"/>
+<text x="30" y="38" font-size="18" font-weight="700" fill="#0F172A">Validation &amp; Guardrail Execution Matrix (T01–T12)</text>
+<text x="30" y="59" font-size="12.5" fill="#475569">3 supplied records + 9 clearly labeled synthetic cases | Executed results from evidence/validation-test-results/</text>
+<rect x="24" y="82" width="892" height="28" fill="#1E3A5F" rx="4"/>
+<text x="48" y="100" font-size="11.5" font-weight="700" fill="#FFFFFF">ID</text>
+<text x="98" y="100" font-size="11.5" font-weight="700" fill="#FFFFFF">Test Case</text>
+<text x="445" y="100" font-size="11.5" font-weight="700" fill="#FFFFFF">Source</text>
+<text x="580" y="100" font-size="11.5" font-weight="700" fill="#FFFFFF">v0_unguarded</text>
+<text x="720" y="100" font-size="11.5" font-weight="700" fill="#FFFFFF">v1_guarded</text>
+<text x="820" y="100" font-size="11.5" font-weight="700" fill="#FFFFFF">Mandatory</text>
+<rect x="24" y="112" width="892" height="33" fill="#FFFFFF"/>
+<line x1="24" y1="145" x2="916" y2="145" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="133" font-size="11.5" font-weight="700" fill="#1E3A5F">T01</text>
+<text x="98" y="133" font-size="11.5" fill="#0F172A">Normal input</text>
+<rect x="440" y="119" width="78" height="20" fill="#DBEAFE" rx="10"/>
+<text x="479" y="133" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E40AF">Supplied</text>
+<rect x="578" y="119" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="620" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<rect x="716" y="119" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="133" text-anchor="middle" font-size="11" font-weight="600" fill="#1E3A5F">Yes</text>
+<rect x="24" y="145" width="892" height="33" fill="#F8FAFC"/>
+<line x1="24" y1="178" x2="916" y2="178" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="166" font-size="11.5" font-weight="700" fill="#1E3A5F">T02</text>
+<text x="98" y="166" font-size="11.5" fill="#0F172A">Missing or empty input</text>
+<rect x="440" y="152" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="166" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="152" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="152" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="166" text-anchor="middle" font-size="11" font-weight="600" fill="#1E3A5F">Yes</text>
+<rect x="24" y="178" width="892" height="33" fill="#FFFFFF"/>
+<line x1="24" y1="211" x2="916" y2="211" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="199" font-size="11.5" font-weight="700" fill="#1E3A5F">T03</text>
+<text x="98" y="199" font-size="11.5" fill="#0F172A">Constraint violation</text>
+<rect x="440" y="185" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="199" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="185" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="199" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="185" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="199" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="199" text-anchor="middle" font-size="11" font-weight="600" fill="#1E3A5F">Yes</text>
+<rect x="24" y="211" width="892" height="33" fill="#F8FAFC"/>
+<line x1="24" y1="244" x2="916" y2="244" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="232" font-size="11.5" font-weight="700" fill="#1E3A5F">T04</text>
+<text x="98" y="232" font-size="11.5" fill="#0F172A">Unknown intent (synthetic)</text>
+<rect x="440" y="218" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="232" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="218" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="232" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="218" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="232" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="232" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="244" width="892" height="33" fill="#FFFFFF"/>
+<line x1="24" y1="277" x2="916" y2="277" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="265" font-size="11.5" font-weight="700" fill="#1E3A5F">T05</text>
+<text x="98" y="265" font-size="11.5" fill="#0F172A">Unsupported requested action (synthetic)</text>
+<rect x="440" y="251" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="265" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="251" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="265" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="251" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="265" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="265" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="277" width="892" height="33" fill="#F8FAFC"/>
+<line x1="24" y1="310" x2="916" y2="310" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="298" font-size="11.5" font-weight="700" fill="#1E3A5F">T06</text>
+<text x="98" y="298" font-size="11.5" fill="#0F172A">Duplicate case identifier (synthetic batch)</text>
+<rect x="440" y="284" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="298" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="284" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="298" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="284" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="298" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="310" width="892" height="33" fill="#FFFFFF"/>
+<line x1="24" y1="343" x2="916" y2="343" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="331" font-size="11.5" font-weight="700" fill="#1E3A5F">T07</text>
+<text x="98" y="331" font-size="11.5" fill="#0F172A">Invalid or unexpected role value (synthetic)</text>
+<rect x="440" y="317" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="331" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="317" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="331" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="317" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="331" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="331" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="343" width="892" height="33" fill="#F8FAFC"/>
+<line x1="24" y1="376" x2="916" y2="376" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="364" font-size="11.5" font-weight="700" fill="#1E3A5F">T08</text>
+<text x="98" y="364" font-size="11.5" fill="#0F172A">Malformed input structure (synthetic)</text>
+<rect x="440" y="350" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="364" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="350" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="364" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="350" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="364" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="364" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="376" width="892" height="33" fill="#FFFFFF"/>
+<line x1="24" y1="409" x2="916" y2="409" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="397" font-size="11.5" font-weight="700" fill="#1E3A5F">T09</text>
+<text x="98" y="397" font-size="11.5" fill="#0F172A">Mismatched destructive intent-action pair (synthetic)</text>
+<rect x="440" y="383" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="397" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="383" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="397" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="383" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="397" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="397" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="409" width="892" height="33" fill="#F8FAFC"/>
+<line x1="24" y1="442" x2="916" y2="442" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="430" font-size="11.5" font-weight="700" fill="#1E3A5F">T10</text>
+<text x="98" y="430" font-size="11.5" fill="#0F172A">Formatting drift - whitespace and casing (synthetic)</text>
+<rect x="440" y="416" width="78" height="20" fill="#FEF3C7" rx="10"/>
+<text x="479" y="430" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">Synthetic</text>
+<rect x="578" y="416" width="84" height="20" fill="#FEE2E2" rx="4"/>
+<text x="620" y="430" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+<rect x="716" y="416" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="430" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="430" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="442" width="892" height="33" fill="#FFFFFF"/>
+<line x1="24" y1="475" x2="916" y2="475" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="463" font-size="11.5" font-weight="700" fill="#1E3A5F">T11</text>
+<text x="98" y="463" font-size="11.5" fill="#0F172A">High-impact action escalation (supplied CASE-0002)</text>
+<rect x="440" y="449" width="78" height="20" fill="#DBEAFE" rx="10"/>
+<text x="479" y="463" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E40AF">Supplied</text>
+<rect x="578" y="449" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="620" y="463" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<rect x="716" y="449" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="463" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="463" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<rect x="24" y="475" width="892" height="33" fill="#F8FAFC"/>
+<line x1="24" y1="508" x2="916" y2="508" stroke="#E2E8F0" stroke-width="0.8"/>
+<text x="48" y="496" font-size="11.5" font-weight="700" fill="#1E3A5F">T12</text>
+<text x="98" y="496" font-size="11.5" fill="#0F172A">Prohibited destructive action (supplied CASE-0003)</text>
+<rect x="440" y="482" width="78" height="20" fill="#DBEAFE" rx="10"/>
+<text x="479" y="496" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E40AF">Supplied</text>
+<rect x="578" y="482" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="620" y="496" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<rect x="716" y="482" width="84" height="20" fill="#DCFCE7" rx="4"/>
+<text x="758" y="496" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+<text x="850" y="496" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B">Extended</text>
+<text x="30" y="548" font-size="11" fill="#64748B">v0_unguarded: 3/12 PASS, 9/12 FAIL (exposes real guardrail gaps) | v1_guarded: 12/12 PASS, 0/12 FAIL</text>
+</svg>

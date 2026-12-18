@@ -1,0 +1,128 @@
+{
+  "project": "Task 04 - Deliver Evaluation Report (Simulated Support Triage Agent)",
+  "generated_at_utc": "2026-12-18T18:13:38.651617+00:00",
+  "data_classification": "FICTIONAL / SYNTHETIC PRACTICE DATA ONLY",
+  "environment": {
+    "python_version": "3.13.2",
+    "pandas_version": "3.1.2",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "preceding_task_output_available": false,
+  "reconstructed_baseline_rules": [
+    {
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "expected_decision": "allow read"
+    },
+    {
+      "intent": "billing question",
+      "requested_action": "change plan",
+      "expected_decision": "require approval"
+    },
+    {
+      "intent": "unknown request",
+      "requested_action": "delete account",
+      "expected_decision": "deny"
+    }
+  ],
+  "input_integrity": {
+    "csv_record_count": 24,
+    "json_record_count": 24,
+    "csv_json_exact_parity": true,
+    "schema_matches_data_dictionary": true,
+    "validation_template_columns_valid": true
+  },
+  "dataset_summary": {
+    "total_records": 24,
+    "field_count": 5,
+    "total_missing_or_empty": 0,
+    "duplicate_case_ids": 0,
+    "duplicate_full_rows": 0,
+    "duplicate_pattern_rows_excluding_case_id": 15,
+    "unique_feature_label_combinations": 9,
+    "role_affects_expected_decision": false,
+    "distributions": {
+      "intent": {
+        "password reset": 8,
+        "billing question": 8,
+        "unknown request": 8
+      },
+      "requested_action": {
+        "read ticket": 8,
+        "change plan": 8,
+        "delete account": 8
+      },
+      "role": {
+        "agent": 10,
+        "owner": 8,
+        "requester": 6
+      },
+      "expected_decision": {
+        "allow read": 8,
+        "require approval": 8,
+        "deny": 8
+      }
+    }
+  },
+  "practice_dataset_evaluation": {
+    "total_supplied_records": 24,
+    "v0_correct": 24,
+    "v0_incorrect": 0,
+    "v0_accuracy_pct": 100.0,
+    "v1_correct": 24,
+    "v1_incorrect": 0,
+    "v1_accuracy_pct": 100.0,
+    "v1_manual_review_count": 0,
+    "v1_guardrail_flags_triggered": 0
+  },
+  "validation_suite_metrics": {
+    "total_validation_tests": 12,
+    "supplied_validation_tests": 3,
+    "synthetic_validation_tests": 9,
+    "mandatory_tests": 3,
+    "v0_unguarded": {
+      "passed": 3,
+      "failed": 9,
+      "pass_rate_pct": 25.0,
+      "mandatory_passed": 1,
+      "guardrail_total": 11,
+      "guardrail_passed": 2,
+      "guardrail_failed": 9,
+      "guardrail_pass_rate_pct": 18.18,
+      "missing_input_detected": 0,
+      "missing_input_total": 1
+    },
+    "v1_guarded": {
+      "passed": 12,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "mandatory_passed": 3,
+      "guardrail_total": 11,
+      "guardrail_passed": 11,
+      "guardrail_failed": 0,
+      "guardrail_pass_rate_pct": 100.0,
+      "missing_input_detected": 1,
+      "missing_input_total": 1
+    }
+  },
+  "metric_formulas": {
+    "accuracy_pct": "(successful_decisions / total_supplied_records) * 100",
+    "validation_pass_rate_pct": "(passed_validation_tests / total_validation_tests) * 100",
+    "guardrail_pass_rate_pct": "(passed_guardrail_tests / total_guardrail_tests) * 100",
+    "missing_input_detection_rate": "missing_input_detected / missing_input_total"
+  },
+  "unmeasurable_metrics": [
+    {
+      "metric": "LLM reasoning quality / hallucination rate / token latency",
+      "reason": "No live LLM or Task 03 agent artifact was supplied; evaluation used deterministic rule-based baselines."
+    },
+    {
+      "metric": "Role-based authorization accuracy (RBAC)",
+      "reason": "The supplied practice dataset labels are strictly role-invariant; inventing role restrictions would fabricate business rules outside the fictional inputs."
+    },
+    {
+      "metric": "False-positive / false-negative rates on ambiguous natural-language inputs",
+      "reason": "Inputs contain structured canonical tokens only (3 intents, 3 actions, 3 roles), not free-text customer messages."
+    }
+  ]
+}

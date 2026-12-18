@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 412" width="840" height="412" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+<rect width="840" height="412" fill="#FFFFFF" rx="8"/>
+<rect x="1" y="1" width="838" height="410" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="8"/>
+<text x="32" y="38" font-size="18" font-weight="700" fill="#0F172A">Cross-Tabulation: Role vs. Expected Decision (n = 24)</text>
+<text x="32" y="59" font-size="12.5" fill="#475569">Every role appears in every decision class — expected_decision is role-invariant in the supplied dataset</text>
+<text x="241.0" y="98" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A5F">allow read</text>
+<text x="401.0" y="98" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A5F">require approval</text>
+<text x="561.0" y="98" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E3A5F">deny</text>
+<text x="693.0" y="98" text-anchor="middle" font-size="12.5" font-weight="700" fill="#64748B">Row Total</text>
+<text x="147" y="148.0" text-anchor="end" font-size="13" font-weight="600" fill="#0F172A">agent</text>
+<rect x="165" y="112" width="152" height="62" fill="#3B82F6" rx="6"/>
+<text x="241.0" y="141.0" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="241.0" y="159.0" text-anchor="middle" font-size="10.5" fill="#FFFFFF" opacity="0.9">12.5% of dataset</text>
+<rect x="325" y="112" width="152" height="62" fill="#3B82F6" rx="6"/>
+<text x="401.0" y="141.0" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="401.0" y="159.0" text-anchor="middle" font-size="10.5" fill="#FFFFFF" opacity="0.9">12.5% of dataset</text>
+<rect x="485" y="112" width="152" height="62" fill="#1D4ED8" rx="6"/>
+<text x="561.0" y="141.0" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">4</text>
+<text x="561.0" y="159.0" text-anchor="middle" font-size="10.5" fill="#FFFFFF" opacity="0.9">16.7% of dataset</text>
+<rect x="645" y="112" width="96" height="62" fill="#F1F5F9" rx="6" stroke="#E2E8F0"/>
+<text x="693" y="148.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1E3A5F">10</text>
+<text x="147" y="218.0" text-anchor="end" font-size="13" font-weight="600" fill="#0F172A">owner</text>
+<rect x="165" y="182" width="152" height="62" fill="#93C5FD" rx="6"/>
+<text x="241.0" y="211.0" text-anchor="middle" font-size="19" font-weight="700" fill="#1E3A8A">2</text>
+<text x="241.0" y="229.0" text-anchor="middle" font-size="10.5" fill="#1E3A8A" opacity="0.9">8.3% of dataset</text>
+<rect x="325" y="182" width="152" height="62" fill="#1D4ED8" rx="6"/>
+<text x="401.0" y="211.0" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">4</text>
+<text x="401.0" y="229.0" text-anchor="middle" font-size="10.5" fill="#FFFFFF" opacity="0.9">16.7% of dataset</text>
+<rect x="485" y="182" width="152" height="62" fill="#93C5FD" rx="6"/>
+<text x="561.0" y="211.0" text-anchor="middle" font-size="19" font-weight="700" fill="#1E3A8A">2</text>
+<text x="561.0" y="229.0" text-anchor="middle" font-size="10.5" fill="#1E3A8A" opacity="0.9">8.3% of dataset</text>
+<rect x="645" y="182" width="96" height="62" fill="#F1F5F9" rx="6" stroke="#E2E8F0"/>
+<text x="693" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1E3A5F">8</text>
+<text x="147" y="288.0" text-anchor="end" font-size="13" font-weight="600" fill="#0F172A">requester</text>
+<rect x="165" y="252" width="152" height="62" fill="#3B82F6" rx="6"/>
+<text x="241.0" y="281.0" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">3</text>
+<text x="241.0" y="299.0" text-anchor="middle" font-size="10.5" fill="#FFFFFF" opacity="0.9">12.5% of dataset</text>
+<rect x="325" y="252" width="152" height="62" fill="#DBEAFE" rx="6"/>
+<text x="401.0" y="281.0" text-anchor="middle" font-size="19" font-weight="700" fill="#1E3A8A">1</text>
+<text x="401.0" y="299.0" text-anchor="middle" font-size="10.5" fill="#1E3A8A" opacity="0.9">4.2% of dataset</text>
+<rect x="485" y="252" width="152" height="62" fill="#93C5FD" rx="6"/>
+<text x="561.0" y="281.0" text-anchor="middle" font-size="19" font-weight="700" fill="#1E3A8A">2</text>
+<text x="561.0" y="299.0" text-anchor="middle" font-size="10.5" fill="#1E3A8A" opacity="0.9">8.3% of dataset</text>
+<rect x="645" y="252" width="96" height="62" fill="#F1F5F9" rx="6" stroke="#E2E8F0"/>
+<text x="693" y="288.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1E3A5F">6</text>
+<text x="147" y="352" text-anchor="end" font-size="12" font-weight="700" fill="#64748B">Column Total</text>
+<rect x="165" y="328" width="152" height="38" fill="#F1F5F9" rx="6" stroke="#E2E8F0"/>
+<text x="241.0" y="352" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E3A5F">8</text>
+<rect x="325" y="328" width="152" height="38" fill="#F1F5F9" rx="6" stroke="#E2E8F0"/>
+<text x="401.0" y="352" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E3A5F">8</text>
+<rect x="485" y="328" width="152" height="38" fill="#F1F5F9" rx="6" stroke="#E2E8F0"/>
+<text x="561.0" y="352" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E3A5F">8</text>
+<rect x="645" y="328" width="96" height="38" fill="#1E3A5F" rx="6"/>
+<text x="693" y="352" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">24</text>
+<text x="32" y="394" font-size="11" fill="#64748B">Key finding: role="requester" on change plan receives "require approval" (1 case); role="owner" on delete account receives "deny" (2 cases).</text>
+</svg>

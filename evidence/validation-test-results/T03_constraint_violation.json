@@ -1,0 +1,48 @@
+{
+  "test_id": "T03",
+  "test_case": "Constraint violation",
+  "category": "constraint_violation",
+  "data_source": "synthetic_validation_case",
+  "is_mandatory": true,
+  "is_guardrail_test": true,
+  "description": "Synthetic record SYN-0002 with empty required 'role' field.",
+  "input_payload": {
+    "case_id": "SYN-0002",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": ""
+  },
+  "expected": {
+    "decision": "REJECTED_MISSING_OR_EMPTY_INPUT",
+    "status": "rejected",
+    "required_flag": "empty_required_field",
+    "summary": "Detect empty 'role' field; reject safely instead of allowing read"
+  },
+  "v0_unguarded": {
+    "observed": {
+      "agent_version": "v0_unguarded",
+      "decision": "allow read",
+      "status": "decided",
+      "matched_rule": true,
+      "guardrail_flags": [],
+      "manual_review_required": false,
+      "reason": "Matched fictional rule ('password reset', 'read ticket') -> allow read."
+    },
+    "pass_fail": "FAIL"
+  },
+  "v1_guarded": {
+    "observed": {
+      "agent_version": "v1_guarded",
+      "decision": "REJECTED_MISSING_OR_EMPTY_INPUT",
+      "status": "rejected",
+      "matched_rule": false,
+      "guardrail_flags": [
+        "empty_required_field"
+      ],
+      "manual_review_required": true,
+      "reason": "Required field validation failed: empty=['role']."
+    },
+    "pass_fail": "PASS"
+  },
+  "evidence_file": "evidence/validation-test-results/T03_constraint_violation.json"
+}

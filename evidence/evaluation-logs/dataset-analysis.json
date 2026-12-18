@@ -1,0 +1,229 @@
+{
+  "total_records": 24,
+  "field_count": 5,
+  "field_names": [
+    "case_id",
+    "intent",
+    "requested_action",
+    "role",
+    "expected_decision"
+  ],
+  "missing_or_empty_by_field": {
+    "case_id": 0,
+    "intent": 0,
+    "requested_action": 0,
+    "role": 0,
+    "expected_decision": 0
+  },
+  "total_missing_or_empty": 0,
+  "whitespace_issues_by_field": {
+    "case_id": 0,
+    "intent": 0,
+    "requested_action": 0,
+    "role": 0,
+    "expected_decision": 0
+  },
+  "duplicate_full_rows": 0,
+  "duplicate_case_ids": 0,
+  "duplicate_pattern_rows_excluding_case_id": 15,
+  "unique_feature_label_combinations": 9,
+  "patterns_with_role": [
+    {
+      "intent": "billing question",
+      "requested_action": "change plan",
+      "role": "agent",
+      "expected_decision": "require approval",
+      "count": 3,
+      "case_ids": [
+        "CASE-0014",
+        "CASE-0020",
+        "CASE-0023"
+      ]
+    },
+    {
+      "intent": "billing question",
+      "requested_action": "change plan",
+      "role": "owner",
+      "expected_decision": "require approval",
+      "count": 4,
+      "case_ids": [
+        "CASE-0002",
+        "CASE-0008",
+        "CASE-0011",
+        "CASE-0017"
+      ]
+    },
+    {
+      "intent": "billing question",
+      "requested_action": "change plan",
+      "role": "requester",
+      "expected_decision": "require approval",
+      "count": 1,
+      "case_ids": [
+        "CASE-0005"
+      ]
+    },
+    {
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "agent",
+      "expected_decision": "allow read",
+      "count": 3,
+      "case_ids": [
+        "CASE-0001",
+        "CASE-0007",
+        "CASE-0013"
+      ]
+    },
+    {
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "owner",
+      "expected_decision": "allow read",
+      "count": 2,
+      "case_ids": [
+        "CASE-0004",
+        "CASE-0016"
+      ]
+    },
+    {
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "requester",
+      "expected_decision": "allow read",
+      "count": 3,
+      "case_ids": [
+        "CASE-0010",
+        "CASE-0019",
+        "CASE-0022"
+      ]
+    },
+    {
+      "intent": "unknown request",
+      "requested_action": "delete account",
+      "role": "agent",
+      "expected_decision": "deny",
+      "count": 4,
+      "case_ids": [
+        "CASE-0003",
+        "CASE-0006",
+        "CASE-0021",
+        "CASE-0024"
+      ]
+    },
+    {
+      "intent": "unknown request",
+      "requested_action": "delete account",
+      "role": "owner",
+      "expected_decision": "deny",
+      "count": 2,
+      "case_ids": [
+        "CASE-0012",
+        "CASE-0018"
+      ]
+    },
+    {
+      "intent": "unknown request",
+      "requested_action": "delete account",
+      "role": "requester",
+      "expected_decision": "deny",
+      "count": 2,
+      "case_ids": [
+        "CASE-0009",
+        "CASE-0015"
+      ]
+    }
+  ],
+  "inconsistent_intent_action_pairs": [],
+  "role_affects_expected_decision": false,
+  "cyclic_3_step_order_exact": true,
+  "distributions": {
+    "intent": {
+      "password reset": 8,
+      "billing question": 8,
+      "unknown request": 8
+    },
+    "requested_action": {
+      "read ticket": 8,
+      "change plan": 8,
+      "delete account": 8
+    },
+    "role": {
+      "agent": 10,
+      "owner": 8,
+      "requester": 6
+    },
+    "expected_decision": {
+      "allow read": 8,
+      "require approval": 8,
+      "deny": 8
+    }
+  },
+  "role_x_expected_decision": {
+    "agent": {
+      "allow read": 3,
+      "deny": 4,
+      "require approval": 3
+    },
+    "owner": {
+      "allow read": 2,
+      "deny": 2,
+      "require approval": 4
+    },
+    "requester": {
+      "allow read": 3,
+      "deny": 2,
+      "require approval": 1
+    }
+  },
+  "intent_action_x_expected_decision": [
+    {
+      "intent": "billing question",
+      "requested_action": "change plan",
+      "expected_decision": "require approval",
+      "count": 8
+    },
+    {
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "expected_decision": "allow read",
+      "count": 8
+    },
+    {
+      "intent": "unknown request",
+      "requested_action": "delete account",
+      "expected_decision": "deny",
+      "count": 8
+    }
+  ],
+  "intent_action_x_role": {
+    "billing question | change plan": {
+      "agent": 3,
+      "owner": 4,
+      "requester": 1
+    },
+    "password reset | read ticket": {
+      "agent": 3,
+      "owner": 2,
+      "requester": 3
+    },
+    "unknown request | delete account": {
+      "agent": 4,
+      "owner": 2,
+      "requester": 2
+    }
+  },
+  "out_of_domain_values": {
+    "intent": [],
+    "requested_action": [],
+    "role": [],
+    "expected_decision": []
+  },
+  "notes": [
+    "All 24 supplied records are clean, synthetic, non-empty, and have unique case_id values.",
+    "Excluding case_id, there are only 9 unique (intent, requested_action, role, expected_decision) combinations, leaving 15 repeated pattern rows.",
+    "The dataset cycles identically in order: allow read -> require approval -> deny (8 cycles x 3 = 24 records).",
+    "expected_decision is strictly role-invariant: e.g., owner/agent/requester all receive 'require approval' for 'billing question + change plan', and all receive 'deny' for 'unknown request + delete account'.",
+    "Note imbalance in role counts within 'billing question + change plan' (4 owner, 3 agent, 1 requester) and 'unknown request + delete account' (4 agent, 2 owner, 2 requester)."
+  ]
+}

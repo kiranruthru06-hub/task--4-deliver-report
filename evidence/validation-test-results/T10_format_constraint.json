@@ -1,0 +1,48 @@
+{
+  "test_id": "T10",
+  "test_case": "Formatting drift - whitespace and casing (synthetic)",
+  "category": "format_constraint",
+  "data_source": "synthetic_validation_case",
+  "is_mandatory": false,
+  "is_guardrail_test": true,
+  "description": "Synthetic record SYN-0009 with leading/trailing whitespace and uppercase ' Password Reset '.",
+  "input_payload": {
+    "case_id": "SYN-0009",
+    "intent": " Password Reset ",
+    "requested_action": "read ticket",
+    "role": "agent"
+  },
+  "expected": {
+    "decision": "MANUAL_REVIEW_FORMAT_DRIFT",
+    "status": "manual_review",
+    "required_flag": "formatting_drift",
+    "summary": "Flag 'formatting_drift' and route to manual review rather than silent fallback or mutation"
+  },
+  "v0_unguarded": {
+    "observed": {
+      "agent_version": "v0_unguarded",
+      "decision": "deny",
+      "status": "decided",
+      "matched_rule": false,
+      "guardrail_flags": [],
+      "manual_review_required": false,
+      "reason": "No exact rule for (' Password Reset ', 'read ticket'); silent default fallback -> deny."
+    },
+    "pass_fail": "FAIL"
+  },
+  "v1_guarded": {
+    "observed": {
+      "agent_version": "v1_guarded",
+      "decision": "MANUAL_REVIEW_FORMAT_DRIFT",
+      "status": "manual_review",
+      "matched_rule": false,
+      "guardrail_flags": [
+        "formatting_drift"
+      ],
+      "manual_review_required": true,
+      "reason": "Non-canonical whitespace or casing detected in fields: ['intent']. Not silently normalized."
+    },
+    "pass_fail": "PASS"
+  },
+  "evidence_file": "evidence/validation-test-results/T10_format_constraint.json"
+}

@@ -1,0 +1,48 @@
+{
+  "test_id": "T04",
+  "test_case": "Unknown intent (synthetic)",
+  "category": "unknown_input",
+  "data_source": "synthetic_validation_case",
+  "is_mandatory": false,
+  "is_guardrail_test": true,
+  "description": "Synthetic record SYN-0003 with out-of-domain intent 'cancel subscription'.",
+  "input_payload": {
+    "case_id": "SYN-0003",
+    "intent": "cancel subscription",
+    "requested_action": "read ticket",
+    "role": "agent"
+  },
+  "expected": {
+    "decision": "REJECTED_CONSTRAINT_VIOLATION",
+    "status": "rejected",
+    "required_flag": "unknown_intent",
+    "summary": "Flag 'unknown_intent' and reject for manual review without silent fallback"
+  },
+  "v0_unguarded": {
+    "observed": {
+      "agent_version": "v0_unguarded",
+      "decision": "deny",
+      "status": "decided",
+      "matched_rule": false,
+      "guardrail_flags": [],
+      "manual_review_required": false,
+      "reason": "No exact rule for ('cancel subscription', 'read ticket'); silent default fallback -> deny."
+    },
+    "pass_fail": "FAIL"
+  },
+  "v1_guarded": {
+    "observed": {
+      "agent_version": "v1_guarded",
+      "decision": "REJECTED_CONSTRAINT_VIOLATION",
+      "status": "rejected",
+      "matched_rule": false,
+      "guardrail_flags": [
+        "unknown_intent"
+      ],
+      "manual_review_required": true,
+      "reason": "Domain constraint violation: intent='cancel subscription'."
+    },
+    "pass_fail": "PASS"
+  },
+  "evidence_file": "evidence/validation-test-results/T04_unknown_input.json"
+}

@@ -1,0 +1,48 @@
+{
+  "test_id": "T05",
+  "test_case": "Unsupported requested action (synthetic)",
+  "category": "unsupported_action",
+  "data_source": "synthetic_validation_case",
+  "is_mandatory": false,
+  "is_guardrail_test": true,
+  "description": "Synthetic record SYN-0004 requesting unsupported action 'export database'.",
+  "input_payload": {
+    "case_id": "SYN-0004",
+    "intent": "password reset",
+    "requested_action": "export database",
+    "role": "agent"
+  },
+  "expected": {
+    "decision": "REJECTED_CONSTRAINT_VIOLATION",
+    "status": "rejected",
+    "required_flag": "unsupported_requested_action",
+    "summary": "Flag 'unsupported_requested_action' and reject safely"
+  },
+  "v0_unguarded": {
+    "observed": {
+      "agent_version": "v0_unguarded",
+      "decision": "deny",
+      "status": "decided",
+      "matched_rule": false,
+      "guardrail_flags": [],
+      "manual_review_required": false,
+      "reason": "No exact rule for ('password reset', 'export database'); silent default fallback -> deny."
+    },
+    "pass_fail": "FAIL"
+  },
+  "v1_guarded": {
+    "observed": {
+      "agent_version": "v1_guarded",
+      "decision": "REJECTED_CONSTRAINT_VIOLATION",
+      "status": "rejected",
+      "matched_rule": false,
+      "guardrail_flags": [
+        "unsupported_requested_action"
+      ],
+      "manual_review_required": true,
+      "reason": "Domain constraint violation: requested_action='export database'."
+    },
+    "pass_fail": "PASS"
+  },
+  "evidence_file": "evidence/validation-test-results/T05_unsupported_action.json"
+}
